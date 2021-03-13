@@ -1,1 +1,1 @@
-[datda API document](https://app.gitbook.com/@datda-developed/s/api-document/)
+[datda API document](https://app.gitbook.com/@sayhello-shim/s/datda-api/)
