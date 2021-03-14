@@ -5,6 +5,8 @@
 심종훈 : back-end
 
 김지운 : Front-end
+<br>
+<img width="234" alt="스크린샷 2021-03-15 오전 4 10 59" src="https://user-images.githubusercontent.com/58800945/111081155-41e9a180-8545-11eb-8817-0c4c5394f983.png">
 
 박한솔 : Front-end
 
