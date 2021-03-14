@@ -52,6 +52,11 @@
 </div>
 </details>
 
+<details>
+<summary>학부모 가입 및 아이 등록 후 guest 창</summary>
+<div markdown="1">
 
+<img src="https://user-images.githubusercontent.com/73202961/111062535-b80dea00-84ec-11eb-879f-fe0bbba19556.gif" height="350">
 
-
+</div>
+</details>
