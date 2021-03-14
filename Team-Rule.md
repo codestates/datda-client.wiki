@@ -5,7 +5,7 @@
 - 오후 12시 전에 컴퓨터 끄기
 - 밥 제 때 먹기 
 - 최소 6시간 이상은 자기 
-- Dev Meeting 은 오후6시 까지 그래서 
+- Dev Meeting 은 오후6시까지! 그 이후는 모각코
 
 ## 2. 코드 스타일 
 
@@ -40,6 +40,6 @@ ex) [CLIENT] [ADD] 컴포넌트에 상태 추가
 ```출처: "https://blog.ull.im/engineering/2019/03/10/logs-on-git.html"```
 
 ## 6. branch naming
-* git checkout -b feature/#12/client
-* git checkout -b feature/#12/server
+* git checkout -b feature#{이슈넘버}
+* git checkout -b feature#{이슈넘버}
 
