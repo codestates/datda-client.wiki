@@ -69,3 +69,12 @@
 
 </div>
 </details>
+
+<details>
+<summary>귀여운 loading 화면</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111062680-aed14d00-84ed-11eb-956d-3f6699172426.gif" height="350">
+
+</div>
+</details>
