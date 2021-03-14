@@ -43,6 +43,15 @@
 </div>
 </details>
 
+<details>
+<summary>원장님의 선생님 승인 후 선생님 로그인</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111062195-d1159b80-84ea-11eb-9e9e-cf87b88b2a18.gif" height="350">
+
+</div>
+</details>
+
 
 
 
