@@ -2,7 +2,7 @@
 <summary>Intro Page</summary>
 <div markdown="1">
 
-<img src="" height="350">
+<img src="https://user-images.githubusercontent.com/73202961/111064163-ddebbc80-84f5-11eb-94f4-96041d9e9f09.gif" height="350">
 
 </div>
 </details>
@@ -93,6 +93,33 @@
 <div markdown="1">
 
 <img src="https://user-images.githubusercontent.com/73202961/111063266-eee5ff00-84f0-11eb-8fa9-5db1a68cbe8b.gif" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>실시간 상태 변경</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111063981-f14a5800-84f4-11eb-8d41-f86e9f9e429d.gif" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>전체 기능 소개</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111064110-95cc9a00-84f5-11eb-9bf5-423348b67b4e.gif" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>전체 기능 소개(모바일용 반응형)</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111064133-b98fe000-84f5-11eb-835e-a66197e20859.gif" height="350">
 
 </div>
 </details>
