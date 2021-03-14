@@ -1,4 +1,22 @@
 <details>
+<summary>Intro Page</summary>
+<div markdown="1">
+
+<img src="" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>Intro Page(모바일용 반응형)</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111063829-1ee2d180-84f4-11eb-900e-86355784dd17.gif" height="350">
+
+</div>
+</details>
+
+<details>
 <summary>메인화면 구성</summary>
 <div markdown="1">
 
