@@ -26,10 +26,19 @@
 </details>
 
 <details>
-<summary>기관 가입</summary>
+<summary>선생님 가입</summary>
 <div markdown="1">
 
 <img src="https://user-images.githubusercontent.com/73202961/111062120-5c426180-84ea-11eb-8027-377f118c0645.gif" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>선생님 가입 후 원장님 반 생성 및 선생님 승인</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111062142-81cf6b00-84ea-11eb-889d-310e2b1d66c1.gif" height="350">
 
 </div>
 </details>
