@@ -62,6 +62,24 @@
 </details>
 
 <details>
+<summary>선생님의 학부모 승인</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111063206-a75f7300-84f0-11eb-83bd-ef91b8cbb5d2.gif" height="350">
+
+</div>
+</details>
+
+<details>
+<summary>선생님 승인 후 학부모 로그인</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111063266-eee5ff00-84f0-11eb-8fa9-5db1a68cbe8b.gif" height="350">
+
+</div>
+</details>
+
+<details>
 <summary>카카오가입 및 로그인</summary>
 <div markdown="1">
 
