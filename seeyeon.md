@@ -11,7 +11,7 @@
 <summary>메인화면 구성(모바일용 반응형)</summary>
 <div markdown="1">
 
-<img src="https://user-images.githubusercontent.com/73202961/111062030-cc9cb300-84e9-11eb-923f-4c9c43e291e5.gif" height="500">
+<img src="https://user-images.githubusercontent.com/73202961/111062030-cc9cb300-84e9-11eb-923f-4c9c43e291e5.gif" height="450">
 
 </div>
 </details>
