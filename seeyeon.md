@@ -60,3 +60,12 @@
 
 </div>
 </details>
+
+<details>
+<summary>카카오가입 및 로그인</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111062577-15a23680-84ed-11eb-9cea-614b64cc2a6e.gif" height="350">
+
+</div>
+</details>
