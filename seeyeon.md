@@ -119,7 +119,7 @@
 <summary>전체 기능 소개(모바일용 반응형)</summary>
 <div markdown="1">
 
-<img src="https://user-images.githubusercontent.com/73202961/111064133-b98fe000-84f5-11eb-835e-a66197e20859.gif" height="350">
+![12 전체 기능 소개(모바일 용)](https://user-images.githubusercontent.com/65399118/111066254-5015ce80-8501-11eb-8a7f-c459a17304d1.gif)
 
 </div>
 </details>
