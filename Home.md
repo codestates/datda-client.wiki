@@ -1,5 +1,8 @@
 # 프로젝트 소개
-LOGO
+
+<img src="https://user-images.githubusercontent.com/70928414/111060407-f81aa000-84df-11eb-82b2-8846b5985493.jpg" width="40%" height="40%"/>
+
+
 
 
 # About
