@@ -25,6 +25,14 @@
 </div>
 </details>
 
+<details>
+<summary>기관 가입</summary>
+<div markdown="1">
+
+<img src="https://user-images.githubusercontent.com/73202961/111062120-5c426180-84ea-11eb-8027-377f118c0645.gif" height="350">
+
+</div>
+</details>
 
 
 
