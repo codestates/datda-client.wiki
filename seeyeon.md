@@ -2,7 +2,7 @@
 <summary>메인화면 구성</summary>
 <div markdown="1">
 
-<img src="https://user-images.githubusercontent.com/73202961/111062042-e3dba080-84e9-11eb-83c6-9ec9acb2191b.gif" height="500">
+<img src="https://user-images.githubusercontent.com/73202961/111062042-e3dba080-84e9-11eb-83c6-9ec9acb2191b.gif" height="350">
 
 </div>
 </details>
